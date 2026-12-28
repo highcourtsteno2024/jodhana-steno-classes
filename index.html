@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jodhana Steno Classes — Online Steno Test Portal</title>
+  <meta name="description" content="Jodhana Steno Classes online Hindi & Mangal Steno dictation test series, live typing portal, auto-checked answer sheets, scorecard & rank list." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <!-- Crisp Devanagari + Latin font pairing (gracefully falls back to system fonts offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="jsc-loader-screen" role="status" aria-live="polite">
+      <div class="jsc-loader-card">
+        <div class="jsc-loader-ring-wrap">
+          <div class="jsc-loader-ring"></div>
+          <div class="jsc-loader-ring jsc-loader-ring-inner"></div>
+          <img src="assets/logo.svg" alt="Jodhana Steno Classes" class="jsc-loader-logo" />
+        </div>
+        <div class="jsc-loader-title"><span>Jodhana</span> Steno Classes</div>
+        <div class="jsc-loader-sub">Loading Portal<span class="jsc-dots"><span>.</span><span>.</span><span>.</span></span></div>
+        <div class="jsc-loader-bar"><span></span></div>
+      </div>
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <!-- Optional Cloud SDKs: Supabase (DB/Auth/Storage) + Razorpay Checkout (gracefully skipped offline) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/diff.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/store.js" defer></script>
+  <script src="js/cloud.js" defer></script>
+  <script src="js/admin.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
