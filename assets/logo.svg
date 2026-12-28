@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96" role="img" aria-label="Jodhana Steno Classes Logo">
+  <defs>
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#1e60a0"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d92b2b"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+  </defs>
+  <!-- Circular subtle emblem backing -->
+  <circle cx="60" cy="48" r="42" fill="#e8f3ff" stroke="#1e60a0" stroke-width="2" opacity="0.9"/>
+  <!-- Stylized shorthand swoosh / fountain pen stroke -->
+  <path d="M16 74 C36 62, 68 38, 104 16 C82 36, 56 58, 22 78 Z" fill="url(#accentGrad)"/>
+  <!-- Wing / nib mark above -->
+  <path d="M40 24 L62 10 L72 20 L54 28 Z" fill="url(#wingGrad)"/>
+  <circle cx="63" cy="17" r="2" fill="#ffffff"/>
+  <!-- Monogram J S -->
+  <text x="27" y="64" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="44" fill="#0b1f3a" letter-spacing="-2">J</text>
+  <text x="53" y="64" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="44" fill="#1e60a0" letter-spacing="-1">S</text>
+  <!-- Bottom shorthand stroke -->
+  <path d="M32 76 Q60 85 90 73" fill="none" stroke="#0b1f3a" stroke-width="3" stroke-linecap="round"/>
+</svg>
